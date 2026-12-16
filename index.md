@@ -21,6 +21,7 @@ As consultas de IP e DNS só acontecem depois que você permite, na própria ext
 - Google Public DNS recebe o domínio analisado na aba Servidor.
 - Google Fonts, o serviço de favicons do Google e o YouTube recebem a fonte, o site ou o vídeo informado nas ferramentas correspondentes.
 - Os sites analisados e os endereços ligados a eles recebem requisições para verificar links, imagens e redirecionamentos. Algumas incluem os cookies que o navegador já tem para aquele endereço.
+- O Google recebe, pela sincronização do Chrome, parte do seu progresso e das suas preferências na extensão, com o nome que você digitar, para repetir esses dados nos computadores em que você usa a mesma conta. Só acontece com a sincronização do Chrome ligada, e não inclui dados dos sites que você visita.
 - Atalhos para serviços externos enviam o endereço ou o domínio da página quando você clica.
 
 Como em qualquer conexão, esses serviços também recebem o seu IP e seguem as próprias políticas de privacidade.
@@ -33,7 +34,7 @@ O uso das informações pelo Duex segue a Política de Dados do Usuário da Chro
 
 ## 4. Como apagar
 
-Use "Apagar dados" na aba Config ou desinstale a extensão. Os arquivos que você baixou ou exportou continuam no computador.
+Use "Apagar dados" na aba Config ou desinstale a extensão. Para apagar os dados sincronizados da sua conta Google, use chrome.google.com/sync. Os arquivos que você baixou ou exportou continuam no computador.
 
 ## 5. Alterações e contato
 
